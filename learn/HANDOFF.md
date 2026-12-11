@@ -1,5 +1,11 @@
 # 阅读学习交接入口
 
+## 最新加入：Models（Mark Manson，2016 修订版）
+
+刚起步的第三条线。原书：`书/Models-用诚实吸引女性-MarkManson-2016修订版.epub`。**绪论已读完，下次从 Part I 第 1 章 Non-Neediness 接读**，每批约 1500 中文字。详见 [交接文档](.claude/handoffs/2026-12-11-203000-models-mark-manson-intro-done.md)。
+
+## 行业研究线（主线，勿混）
+
 当前学习：肖璟《如何快速了解一个行业》（行业研究线）。**在本目录（`learn/`）开 pi。**
 
 请先完整读取：[最新交接文档](.claude/handoffs/2026-12-11-190000-industry-research-ch11-done.md)。
