@@ -2,5 +2,6 @@
   "theme": "obsidian",
   "enabledCssSnippets": [
     "codex-like"
-  ]
+  ],
+  "showRibbon": true
 }
